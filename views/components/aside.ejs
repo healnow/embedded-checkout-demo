@@ -1,0 +1,45 @@
+<aside class="aside">
+  <h2>Order summary</h2>
+  <ul id="order-items">
+
+  </ul>
+  <div id="order-total">
+    <div class="subtotal box">
+      <p class="label">Subtotal</p>
+      <p class="price" data-amount="1" data-value="totals.subtotal_in_cents"></p>
+    </div>
+    <div class="fees box">
+      <p class="label">Fees</p>
+      <p class="price" data-amount="1" data-value="totals.fees_in_cents"></p>
+    </div>
+    <div class="shipping box">
+      <p class="label">Shipping</p>
+      <p class="price" data-amount="1" data-value="totals.shipping_price_in_cents"></p>
+    </div>
+    <div class="total box">
+        <p class="label">Total</p>
+        <p class="price" data-amount="1" data-value="total_in_cents"></p>
+    </div>
+  </div>
+  <div id="demo">
+    <p class="label">Demo in test mode</p>
+    <p class="note">You can copy and paste the following test card to complete demo transaction:</p>
+    <p class="note">
+      <strong onclick="copyText(this)">4444 3333 2222 1111</strong>
+    </p>
+    <div class="note">
+      <div>
+        <em>(click on number to copy it to clipboard)</em>
+      </div>
+    </div>
+  </div>
+</aside>
+
+<script>
+  function copyText(el) {
+    const text = el.textContent.trim();
+    navigator.clipboard.writeText(text).then(() => {
+
+    });
+  }
+</script>

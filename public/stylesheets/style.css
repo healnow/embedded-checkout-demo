@@ -1,0 +1,307 @@
+:root {
+  --primary-color: #00B7FF;
+  --secondary-color: #292929;
+  --background-color: #f8faff;
+  --text-color: #292929;
+}
+
+@font-face {
+  font-family: Switzer;
+  src: url("https://cdn.prod.website-files.com/68642b6337560ab3d47a93aa/68642c3c77a310f2ba12668a_Switzer-VariableItalic.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: Switzer;
+  src: url("https://cdn.prod.website-files.com/68642b6337560ab3d47a93aa/68642c3ca0d9ac75ffa7f798_Switzer-Thin.ttf") format("truetype");
+  font-weight: 100;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: Switzer;
+  src: url("https://cdn.prod.website-files.com/68642b6337560ab3d47a93aa/68642c3c6a0b4227c9bcbdd5_Switzer-Semibold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: Switzer;
+  src: url("https://cdn.prod.website-files.com/68642b6337560ab3d47a93aa/68642c3cde4fd3c281f8b4ff_Switzer-ThinItalic.ttf") format("truetype");
+  font-weight: 100;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: Switzer;
+  src: url("https://cdn.prod.website-files.com/68642b6337560ab3d47a93aa/68642c3ca5f544fe27aea59e_Switzer-SemiboldItalic.ttf") format("truetype");
+  font-weight: 600;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: Switzer Variable;
+  src: url("https://cdn.prod.website-files.com/68642b6337560ab3d47a93aa/68642c3c4e3c7eaa40ae9123_Switzer-Variable.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: Switzer;
+  src: url("https://cdn.prod.website-files.com/68642b6337560ab3d47a93aa/68642c3cadab24b54941b579_Switzer-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+body {
+  margin: 0;
+  font: 14px -apple-system, system-ui, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  color: #292929;
+  background: var(--background-color);
+  padding-top: 60px;
+
+  @media (min-width: 992px) {
+    padding-top: 80px;
+  }
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+main {
+
+}
+
+.page {
+
+}
+
+.nav {
+  position: fixed;
+  left: 0; top: 0;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 17px 20px;
+  background: #fff;
+  border-bottom: 1px solid #efeffa;
+  z-index: 10;
+
+  svg {
+    height: 24px; width: auto;
+  }
+
+  a {
+    line-height: 1;
+    text-decoration: none;
+  }
+}
+
+@media (min-width: 768px) {
+
+  .nav {
+    padding: 22px 30px;
+
+    svg {
+      height: auto;
+    }
+  }
+}
+
+.page-content {
+  max-width: 640px;
+  margin: 0 auto;
+  padding: 40px 20px;
+
+  @media (max-width: 991px) {
+    text-align: center;
+  }
+}
+
+a {
+  color: #00B7FF;
+}
+
+form {
+  max-width: 530px;
+
+  @media (max-width: 991px) {
+    margin: 0 auto;
+  }
+
+  @media (min-width: 992px) {
+    transform: translateX(-170px);
+  }
+}
+
+h1 {
+  margin: 0;
+}
+
+button {
+  border: none;
+  outline: none;
+  cursor: pointer;
+  overflow: visible;
+  font: inherit;
+  width: 100%;
+  line-height: normal;
+  text-align: inherit;
+  border-radius: 4px;
+  padding: 12px 40px;
+  background-color: #292929;
+  color: #fff;
+  justify-content: center;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  transition: background-color .1s ease-in;
+}
+
+label {
+  font-size: .875rem;
+  color: #5e5e5e;
+  display: block;
+  margin-bottom: 5px;
+  font-weight: 500;
+}
+
+select {
+  font-size: 1rem;
+  font-family: inherit;
+  border-radius: 4px;
+  height: 40px;
+  padding: 7px 12px 9px;
+  width: 100%;
+  border: 0;
+  box-shadow: inset 0 0 0 1px #dcdcdc;
+  transition: box-shadow .1s ease-in;
+  margin-bottom: 0.75rem;
+}
+
+nav {
+  margin: 0.5rem 0 1rem;
+}
+
+nav ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+nav ul li {
+  display: inline-block;
+  margin-right: 0.5rem;
+}
+
+.aside {
+  display: none;
+  position: fixed;
+  right: 0; top: 0;
+  height: 100dvh; width: 320px;
+  background: #fff;
+  padding: 100px 20px 20px;
+  overflow: auto;
+  box-shadow: -2px 0 5px rgba(0, 0, 0, 0.04);
+  z-index: 5;
+
+  @media (min-width: 992px) {
+    display: block;
+    width: 400px;
+  }
+}
+
+#order-items {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  gap: 10px 0;
+  padding-top: 20px;
+  border-top: 1px solid #dcdcdc;
+}
+
+#order-items li {
+  display: flex;
+  align-items: center;
+
+  .label {
+    font-weight: 600;
+    font-size: 16px;
+  }
+
+  .count {
+    margin-left: auto;
+    padding-left: 20px;
+    color: #777;
+  }
+}
+
+#order-items li > .total-price {
+  padding-left: 20px;
+}
+
+#order-total {
+  margin-top: 20px;
+  padding-top: 20px;
+  border-top: 1px solid #dcdcdc;
+}
+
+#order-total .box {
+  display: flex;
+  align-items: center;
+
+  p {
+    margin: 0;
+  }
+}
+
+#order-total .box:not(:first-child) {
+  margin-top: 10px;
+}
+
+#order-total .total .price {
+  font-weight: 600;
+}
+
+#order-total .box .label {
+  font-weight: 600;
+  font-size: 16px;
+}
+
+#order-total .box .price {
+  margin-left: auto;
+  padding-left: 20px;
+}
+
+#demo {
+  padding: 20px;
+  border-radius: 5px;
+  background: #eef1f7;
+  margin-top: 30px;
+
+  p {
+    margin: 0 0 1em;
+  }
+
+  .note {
+
+    em {
+      font-size: 12px;
+    }
+  }
+}
