@@ -16,14 +16,14 @@ module.exports = () => {
       },
       items: [
         {
-          name: "Line Item 1",
-          unit_price_in_cents: 699,
-          qty: 10
+          name: "Azelaic Acid 15% Gel",
+          unit_price_in_cents: 4500,
+          qty: 2
         },
         {
-          name: "Line Item 2",
-          unit_price_in_cents: 299,
-          qty: 7
+          name: "C-Vitamin B Complex (High)",
+          unit_price_in_cents: 6000,
+          qty: 3
         },
       ]
     }, {

@@ -252,7 +252,7 @@ nav ul li {
 
   .label {
     font-weight: 600;
-    font-size: 16px;
+    font-size: 14px;
   }
 
   .count {
@@ -314,6 +314,14 @@ nav ul li {
     em {
       font-size: 12px;
     }
+    
+    strong {
+      cursor: pointer;
+    }
+  }
+
+  .note.fixed {
+    margin-bottom: 0;
   }
 }
 
