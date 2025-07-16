@@ -107,6 +107,17 @@ main {
     line-height: 1;
     text-decoration: none;
   }
+
+  span {
+    font-weight: 600;
+  }
+}
+
+@media (max-width: 340px) {
+
+  .nav span {
+    font-size: 12px;
+  }
 }
 
 @media (min-width: 768px) {
@@ -303,5 +314,45 @@ nav ul li {
     em {
       font-size: 12px;
     }
+  }
+}
+
+.loader,
+.loader:after {
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+}
+
+.loader {
+  margin: 30px auto;
+  font-size: 10px;
+  position: relative;
+  text-indent: -9999em;
+}
+
+.loader::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 0;
+  border: 3px solid rgba(0, 0, 0, .1);
+  border-left: 3px solid #000;
+  transform: translateZ(0);
+  animation: load .7s infinite linear;
+  opacity: 1;
+  transition: opacity .1s ease-in;
+}
+
+.loader.hidden::after {
+  opacity: 0;
+}
+
+@keyframes load {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
   }
 }
