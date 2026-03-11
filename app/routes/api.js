@@ -8,11 +8,11 @@ module.exports = () => {
     // Make an API call to create an checkout session
     axios.post(`${process.env.API_URL}/checkout/sessions`, {
       patient: {
-        first_name: "Jane",
+        first_name: "John",
         last_name: "Doe",
         dob: "1999-12-31",
-        phone: "+1111111111",
-        email: "jane@healnow.io"
+        phone: "+12125550111",
+        email: "test@example.com"
       },
       items: [
         {
