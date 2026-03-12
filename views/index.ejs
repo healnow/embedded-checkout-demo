@@ -27,6 +27,10 @@
     const checkout = PaymentsUI.checkout(checkoutUrl);
 
     checkout.mount('#payment-form');
+
+    checkout.onPayment((order) => {
+      console.log(order);
+    });
   }
 
   const createSession = () => fetch('/api/checkout-session', {
