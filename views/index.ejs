@@ -26,10 +26,15 @@
   const initialize = (checkoutUrl) => {
     const checkout = PaymentsUI.checkout(checkoutUrl);
 
-    checkout.mount('#payment-form');
+    checkout.mount('#payment-form')
+      .then(() => console.log('Checkout ready'));
 
+    // Handle successful payment
     checkout.onPayment((order) => {
       console.log(order);
+
+      // Remove the checkout from the DOM
+      // checkout.unmount();
     });
   }
 
