@@ -32,6 +32,6 @@ app.use((err, req, res) => {
   res.render('error');
 });
 
-app.locals.scriptUrl = process.env.SCRIPT_URL || 'https://js.healnow.io/payments-ui/v1.1.0/';
+app.locals.scriptUrl = process.env.SCRIPT_URL || 'https://js.healnow.io/payments-ui/v1.2.0/';
 
 module.exports = app;
