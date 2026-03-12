@@ -6,10 +6,7 @@ module.exports = () => {
   router.get('/checkout', (req, res) => res.render('checkout'));
 
   router.get('/', (req, res) => {
-    res.render('index', {
-      client_key: process.env.CLIENT_KEY,
-      base_url: process.env.CHECKOUT_URL
-    });
+    res.render('index');
   });
 
   router.get('/card', (req, res) => {
