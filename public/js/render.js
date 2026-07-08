@@ -8,7 +8,7 @@ export function renderLineItems(items, containerSelector = '#order-items') {
     const li = document.createElement('li');
     li.innerHTML = `
       <span class="label">${item.name}</span>
-      <div class="count">${item.qty} x <span class="price">$${(item.unit_price_in_cents / 100).toFixed(2)}</span></div>
+      <div class="count">${item.count} x <span class="price">$${(item.price_in_cents / 100).toFixed(2)}</span></div>
       <span class="total-price">$${(item.total_in_cents / 100).toFixed(2)}</span>
     `;
     container.appendChild(li);
