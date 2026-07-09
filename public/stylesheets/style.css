@@ -299,6 +299,17 @@ nav ul li {
   padding-left: 20px;
 }
 
+.pay-button {
+  margin-top: 20px;
+  padding: 14px 40px;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.pay-button:hover {
+  background-color: #000;
+}
+
 #demo {
   padding: 20px;
   border-radius: 5px;

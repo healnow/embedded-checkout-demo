@@ -24,10 +24,13 @@
   import { renderLineItems, getValueByPath } from '/js/render.js';
 
   const initialize = (checkoutUrl) => {
-    const checkout = PaymentsUI.checkout(checkoutUrl);
+    const checkout = PaymentsUI.checkout(checkoutUrl, { submitButton: false });
 
     checkout.mount('#payment-form')
       .then(() => console.log('Checkout ready'));
+
+      const payButton = document.getElementById('pay-button');
+      payButton?.addEventListener('click', () => checkout.submit());
 
     // Handle successful payment
     checkout.onPayment((order) => {
